@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dubendi Grocery</title>
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="inner">
+        <a href="#" class="logo">Elnur Fruit</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" class="active">Ana səhifə</a></li>
+            <li><a href="#products">Mağaza</a></li>
+            <li><a href="#contacts">Haqqımızda</a></li>
+            <li><a href="#contacts">Əlaqə</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" title="Səbət">
+                <i class="fa fa-shopping-bag"></i>
+                <span class="cart-badge">3</span>
+            </a>
+            <a href="#" title="İstək siyahısı"><i class="fa fa-heart"></i><span class="wishlist-badge">0</span></a>
+            <a href="#" title="Hesab"><i class="fas fa-user"></i></a>
+            <button class="hamburger" onclick="document.getElementById('navLinks').classList.toggle('open')">
+                <i class="fa fa-bars"></i>
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="inner">
+        <div class="hero-text">
+            <h4>100% Orqanik Qidalar</h4>
+            <h1>Orqanik Tərəvəzlər &amp; Meyvələr</h1>
+            <div class="search-bar">
+                <input type="text" placeholder="Məhsul Axtar...">
+                <button>Axtar</button>
+            </div>
+        </div>
+        <div class="hero-img">
+            <img src="img/hero-img-1.png" alt="Fresh fruits and vegetables">
+        </div>
+    </div>
+</section>
+
+<!-- Features Strip -->
+<section class="features">
+    <div class="container">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-car-side"></i></div>
+                <h5>Pulsuz Çatdırılma</h5>
+                <p>300 və üzəri pulsuz çatdırılma</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-user-shield"></i></div>
+                <h5>Təhlükəsiz Ödəmə</h5>
+                <p>100% təhlükəsiz ödəmə</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-exchange-alt"></i></div>
+                <h5>30 Gündə Qaytarılma</h5>
+                <p>30 gün ərzində qaytarılma imkanı</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fa fa-phone-alt"></i></div>
+                <h5>24/7 Dəstək</h5>
+                <p>24/7 dəstək xidməti</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Məhsullar -->
+<section id="products" class="products section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Bizim Məhsullarımız</h2>
+        </div>
+        <div class="tabs">
+            <button class="tab-btn active" onclick="filterProducts('all', this)">Bütün Məhsullar</button>
+            <button class="tab-btn" onclick="filterProducts('vegetables', this)">Tərəvəzlər</button>
+            <button class="tab-btn" onclick="filterProducts('fruits', this)">Meyvələr</button>
+            <button class="tab-btn" onclick="filterProducts('bread', this)">Un</button>
+            <button class="tab-btn" onclick="filterProducts('meat', this)">Ət</button>
+        </div>
+        <div class="products-grid" id="productsGrid">
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-5.jpg" alt="Grapes">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Üzüm</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-2.jpg" alt="Raspberries">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Moruq</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-4.jpg" alt="Apricots">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Ərik</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-3.jpg" alt="Banana">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Banan</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-1.jpg" alt="Oranges">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Portağal</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="fruits">
+                <img src="img/fruite-item-6.jpg" alt="Apple">
+                <div class="body">
+                    <span class="tag">Meyvə</span>
+                    <h4>Alma</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$4.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="vegetables">
+                <img src="img/vegetable-item-1.jpg" alt="Tomato">
+                <div class="body">
+                    <span class="tag">Tərəvəz</span>
+                    <h4>Pomidor</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$3.49 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card" data-cat="vegetables">
+                <img src="img/vegetable-item-2.jpg" alt="Carrot">
+                <div class="body">
+                    <span class="tag">Tərəvəz</span>
+                    <h4>Brokoli</h4>
+                    <p>Ən yaxşı tərəvəz və meyvələr</p>
+                    <div class="footer">
+                        <span class="price">$2.99 / kg</span>
+                        <a href="#" class="btn btn-outline"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Promo Banners -->
+<section class="section" style="background: #fafafa;">
+    <div class="container">
+        <div class="promos-grid">
+            <div class="promo-card">
+                <img src="img/featur-1.jpg" alt="Fresh Apples">
+                <div class="promo-label">
+                    <h5>Təzə Alma</h5>
+                    <h3>20% Endirim</h3>
+                </div>
+            </div>
+            <div class="promo-card">
+                <img src="img/featur-2.jpg" alt="Tasty Fruits">
+                <div class="promo-label" style="background:#333;">
+                    <h5>Dadlı Meyvələr</h5>
+                    <h3>Əlavə Çatdırılma</h3>
+                </div>
+            </div>
+            <div class="promo-card">
+                <img src="img/featur-3.jpg" alt="Exotic Vegetables">
+                <div class="promo-label" style="background: var(--secondary);">
+                    <h5>Ekzotik Tərəvəz</h5>
+                    <h3>Endirim $30</h3>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Banner -->
+<section class="banner">
+    <div class="inner">
+        <div class="banner-text">
+            <h1>Təzə ekzotik meyvələr</h1>
+            <p style="color:#fff; font-size:1.5rem; font-weight:600;">Bizimlə</p>
+            <p>Birbaşa yerli təsərrüfatlardan alınan təzə üzvi meyvə və tərəvəzlərin ən yaxşı seçimini kəşf edin.</p>
+            <a href="#products" class="btn" style="background:#fff; color:#333; margin-top:8px;">İndi Al</a>
+        </div>
+        <div class="banner-img">
+            <img src="img/baner-1.png" alt="Fresh Exotic Fruits">
+        </div>
+    </div>
+</section>
+
+<!-- Bestsellers -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Məhsullar</h2>
+            <p>Ən çox sevilən məhsullarımız minlərlə xoşbəxt müştəri tərəfindən seçilir.</p>
+        </div>
+        <div class="bestsellers-grid">
+            <div class="bestseller-card">
+                <img src="img/best-product-1.jpg" alt="Organic Tomato">
+                <div class="info">
+                    <h5>Orqanik Portağal</h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+            <div class="bestseller-card">
+                <img src="img/best-product-2.jpg" alt="Fresh Carrots">
+                <div class="info">
+                    <h5>Moruq</h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+            <div class="bestseller-card">
+                <img src="img/best-product-3.jpg" alt="Organic Lettuce">
+                <div class="info">
+                    <h5>Banan</h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+            <div class="bestseller-card">
+                <img src="img/best-product-4.jpg" alt="Bell Pepper">
+                <div class="info">
+                    <h5>Ərik</h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+            <div class="bestseller-card">
+                <img src="img/best-product-5.jpg" alt="Sweet Corn">
+                <div class="info">
+                    <h5>Üzüm<main></main></h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+            <div class="bestseller-card">
+                <img src="img/best-product-6.jpg" alt="Red Cabbage">
+                <div class="info">
+                    <h5>Alma</h5>
+                    <div class="stars">★★★★☆</div>
+                    <p class="price">$3.12</p>
+                    <a href="#" class="btn btn-outline" style="padding:6px 16px; font-size:.85rem;"><i class="fa fa-shopping-bag"></i> Əlavə Et</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Stats -->
+<section class="stats section">
+    <div class="container">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <i class="fa fa-users"></i>
+                <h4>Məmnun Müştərilər</h4>
+                <h1>1963</h1>
+            </div>
+            <div class="stat-card">
+                <i class="fa fa-thumbs-up"></i>
+                <h4>Xidmətin Keyfiyyəti</h4>
+                <h1>99%</h1>
+            </div>
+            <div class="stat-card">
+                <i class="fa fa-certificate"></i>
+                <h4>Keyfiyyət Sertifikatı</h4>
+                <h1>33</h1>
+            </div>
+            <div class="stat-card">
+                <i class="fa fa-box"></i>
+                <h4>Əlçatan Məhsullar</h4>
+                <h1>789</h1>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Testimonials -->
+<section class="section">
+    <div class="container">
+        <div class="section-title">
+            <h2>Müştərilərimizin Dedikləri</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <p>"Lorem Ipsum is simply dummy text of the printing industry. It has been the standard dummy text since the 1500s."</p>
+                <div class="testi-author">
+                    <img src="img/testimonial-1.jpg" alt="Client">
+                    <div>
+                        <h4>Michael Jackson</h4>
+                        <span>Məmnun Müştəri</span>
+                        <div class="stars">★★★★☆</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p>"Lorem Ipsum is simply dummy text of the printing industry. It has been the standard dummy text since the 1500s."</p>
+                <div class="testi-author">
+                    <img src="img/testimonial-1.jpg" alt="Client">
+                    <div>
+                        <h4>Orxan Lokbatanli</h4>
+                        <span>Məmnun Müştəri</span>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p>"Lorem Ipsum is simply dummy text of the printing industry. It has been the standard dummy text since the 1500s."</p>
+                <div class="testi-author">
+                    <img src="img/testimonial-1.jpg" alt="Client">
+                    <div>
+                        <h4>Əliekber Yasamalli</h4>
+                        <span>Məmnun Müştəri</span>
+                        <div class="stars">★★★★★</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer id="contacts" class="footer">
+    <div class="container">
+        <div class="footer-top">
+            <div class="footer-logo">
+                <h1>Elnur Fruit</h1>
+                <span>Təzə Məhsullar</span>
+            </div>
+            <div class="footer-subscribe">
+                <input type="email" placeholder="Your E-poçt">
+                <button>Abunə ol</button>
+            </div>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Niyə İnsanlar Bizi Bəyənirlər</h4>
+                <p>Biz 2013-cu ildən təzə üzvi məhsullar təqdim edirik. Ölkə üzrə minlərlə ailənin etibar etdiyi.</p>
+                <br>
+                <a href="#" class="btn btn-outline" style="font-size:.85rem;">Ətraflı</a>
+            </div>
+            <div class="footer-col">
+                <h4>Shop Info</h4>
+                <a href="#">Haqqımızda Us</a>
+                <a href="#">Əlaqə Us</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms &amp; Conditions</a>
+                <a href="#">Return Policy</a>
+                <a href="#">FAQs &amp; Help</a>
+            </div>
+            <div class="footer-col">
+                <h4>Hesab</h4>
+                <a href="#">Mənim Hesab</a>
+                <a href="#">Shop Details</a>
+                <a href="#">Shopping Səbət</a>
+                <a href="#">İstək siyahısı</a>
+                <a href="#">Order History</a>
+                <a href="#">International Orders</a>
+            </div>
+            <div class="footer-col">
+                <h4>Əlaqə</h4>
+                <p>📍 Masazir istiqlaliyet kuc</p>
+                <br>
+                <p>✉️ nesirlielnur70@gmail.com</p>s
+                <br>
+                <p>📞 +994 12 345 67 89</p>
+                <br>
+                <p>Payment Accepted:</p>
+                <img src="img/payment.png" alt="Payment methods" style="margin-top:8px;">
+            </div>
+        </div>
+    </div>
+    <div class="copyright">
+        <p>&copy; 2024 <a href="#">Fruitables</a>. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Back to top -->
+<a href="#" class="back-top"><i class="fa fa-arrow-up"></i></a>
+
+<script>
+function filterProducts(cat, btn) {
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('.product-card').forEach(card => {
+        card.style.display = (cat === 'all' || card.dataset.cat === cat) ? '' : 'none';
+    });
+}
+</script>
+
+<div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+        <h3>Basket</h3>
+        <button id="closeCart">&times;</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+</div>
+<div id="cartOverlay" class="cart-overlay"></div>
+
+<div id="wishlistDrawer" class="cart-drawer">
+    <div class="cart-header">
+        <h3>İstək siyahısı</h3>
+        <button id="closeWishlist">&times;</button>
+    </div>
+    <div id="wishlistItems" class="cart-items"></div>
+</div>
+
+<div id="accountModal" class="account-modal">
+<div class="account-box">
+<button id="closeAccount" class="close-btn">&times;</button>
+<h3>Qeydiyyat</h3>
+<form class="register-form">
+<input type="text" placeholder="Ad Soyad">
+<input type="email" placeholder="E-poçt">
+<input type="password" placeholder="Şifrə">
+<button type="submit">Qeydiyyatdan keç</button>
+</form>
+</div></div>
+
+<script src="js/app.js"></script>
+
+</body>
+</html>
